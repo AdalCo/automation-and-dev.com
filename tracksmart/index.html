@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Track$mart — Your finances, your device, your control</title>
-    <meta name="description" content="Build better spending habits with AI-powered insights, smart budgets, and cash flow forecasting — all on-device. Your data never leaves your phone.">
+    <title>Zeroed — Zero-Based Budget for iPhone</title>
+    <meta name="description" content="Give every dollar a job. Zeroed is zero-based budgeting for iPhone and iPad: assign the money you have, see what's left in every category, and stay on plan. Your finances stay on your device.">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
     <!-- Open Graph -->
-    <meta property="og:title" content="Track$mart — Privacy-First Expense Tracker">
-    <meta property="og:description" content="AI-powered insights, smart budgets, and cash flow forecasting — all on-device. Your data never leaves your phone.">
-    <meta property="og:image" content="https://automation-and-dev.com/tracksmart/screenshots/01-Financial-Health-Light_framed.png">
+    <meta property="og:title" content="Zeroed — Zero-Based Budget">
+    <meta property="og:description" content="Give every dollar a job. Assign the money you have, see what's left in every category, and stay on plan. Try it free for 2 months.">
+    <!-- Switch to a 2.0 screenshot (e.g. screenshots/01-Budget-Light_framed.png) once it's added. -->
+    <meta property="og:image" content="https://automation-and-dev.com/tracksmart/icon-light.png">
     <meta property="og:url" content="https://automation-and-dev.com/tracksmart/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
@@ -38,10 +39,10 @@
                 <div class="nav-icon">
                     <picture>
                         <source srcset="icon-light.png" media="(prefers-color-scheme: light)">
-                        <img src="icon-dark.png" alt="TrackSmart" width="32" height="32">
+                        <img src="icon-dark.png" alt="Zeroed" width="32" height="32">
                     </picture>
                 </div>
-                <span>Track$mart</span>
+                <span>Zeroed</span>
             </a>
             <button class="nav-hamburger" aria-label="Menu" aria-expanded="false">
                 <span></span><span></span><span></span>
@@ -60,14 +61,14 @@
             <div class="hero-icon">
                 <picture>
                     <source srcset="icon-light.png" media="(prefers-color-scheme: light)">
-                    <img src="icon-dark.png" alt="TrackSmart" width="96" height="96">
+                    <img src="icon-dark.png" alt="Zeroed" width="96" height="96">
                 </picture>
             </div>
-            <h1>Track<span class="dollar">$</span>mart</h1>
-            <p class="subtitle">Your finances, your device, your control.</p>
-            <p class="desc">Build better spending habits with AI-powered insights, smart budgets, and cash flow forecasting — all on-device. Your data never leaves your phone.</p>
+            <h1>Zeroed</h1>
+            <p class="subtitle">Give every dollar a job.</p>
+            <p class="desc">Zero-based budgeting for iPhone and iPad. Assign the money you have, see what's left in every category, and stay on plan all month. Your finances stay on your device and in your own iCloud.</p>
             <div class="badge-row">
-                <a href="https://apps.apple.com/app/tracksmart/id6761645067" class="app-store-badge">
+                <a href="https://apps.apple.com/app/zeroed/id6761645067" class="app-store-badge">
                     <picture>
                         <source srcset="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" media="(prefers-color-scheme: light)">
                         <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store">
@@ -77,8 +78,8 @@
             <div class="hero-phone">
                 <div class="hero-phone-glow"></div>
                 <picture>
-                    <source srcset="screenshots/01-Financial-Health-Light_framed.png" media="(prefers-color-scheme: light)">
-                    <img src="screenshots/01-Financial-Health_framed.png" alt="TrackSmart Financial Health Score — 97 out of 100" width="260" height="532">
+                    <source srcset="screenshots/01-Budget-Light_framed.png" media="(prefers-color-scheme: light)">
+                    <img src="screenshots/01-Budget_framed.png" alt="Zeroed budget with Ready to Assign and categories" width="260" height="532">
                 </picture>
             </div>
         </div>
@@ -87,7 +88,7 @@
     <div class="privacy-banner">
         <span class="privacy-pill">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            100% on-device. Zero third-party tracking.
+            Your finances stay yours. No ads, no data sales.
         </span>
     </div>
 
@@ -96,207 +97,209 @@
          ======================== -->
     <section class="features" id="features">
         <div class="container">
-            <h2>Everything you need to take control</h2>
+            <h2>A budget that keeps up with you</h2>
             <div class="screenshot-toggle-bar">
                 <span class="toggle-hint">Preview in</span>
                 <button id="screenshot-toggle" class="theme-toggle" aria-label="Toggle screenshot theme"></button>
             </div>
 
-            <!-- Row 1: Money Flow — arrow.left.arrow.right -->
+            <!-- Row 1: Every dollar gets a job -->
             <div class="feature-row reveal">
                 <div class="feature-text">
-                    <div class="feature-icon circle-icon" style="background: #4ECDC4;">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" y1="8" x2="22" y2="8"/><polyline points="6 4 2 8 6 12"/><line x1="22" y1="16" x2="2" y2="16"/><polyline points="18 12 22 16 18 20"/></svg>
+                    <div class="feature-icon circle-icon" style="background: #34C759;">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><line x1="12" y1="6" x2="12" y2="18"/></svg>
                     </div>
-                    <h3>Money Flow Visualization</h3>
-                    <p>A Sankey diagram shows exactly how money flows from your accounts to spending categories. Follow every dollar from source to destination.</p>
+                    <h3>Every dollar gets a job</h3>
+                    <p>Ready to Assign shows the money you have that isn't planned yet. Assign it to categories until it reaches zero, and always know what's left to spend in each one.</p>
                 </div>
                 <div class="feature-screenshot">
                     <picture>
-                        <source srcset="screenshots/02-Money-Flow-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/02-Money-Flow_framed.png" alt="Money Flow screen" loading="lazy">
+                        <source srcset="screenshots/01-Budget-Light_framed.png" media="(prefers-color-scheme: light)">
+                        <img src="screenshots/01-Budget_framed.png" alt="Budget screen with Ready to Assign" loading="lazy">
                     </picture>
                 </div>
             </div>
 
-            <!-- Row 2: AI Spending Intelligence — brain.head.profile.fill -->
+            <!-- Row 2: Targets -->
             <div class="feature-row reverse reveal">
                 <div class="feature-text">
                     <div class="feature-icon circle-icon" style="background: #5F27CD;">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 1 7 7c0 2.5-1.3 4.7-3.2 6H12"/><path d="M8.8 15A7 7 0 0 1 5 9a7 7 0 0 1 7-7"/><path d="M9 9.4c0-.8.6-1.4 1.3-1.4.8 0 1.4.6 1.4 1.4a1.4 1.4 0 0 1-1.4 1.3c-.7 0-1.2.6-1.2 1.3v.8"/><circle cx="10" cy="15" r=".5" fill="white"/><path d="M8 18h8"/><path d="M9 21h6"/></svg>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
                     </div>
-                    <h3>AI Spending Intelligence</h3>
-                    <p>On-device machine learning predicts your future spending with confidence scores. Get personalized insights and category trends — all processed privately on your device.</p>
+                    <h3>Targets that plan ahead</h3>
+                    <p>Set a weekly or monthly amount, or save toward a total by a date. Assign to Targets funds every category in one tap, and Monthly Targets shows how your plan compares with the income you expect.</p>
                 </div>
                 <div class="feature-screenshot">
                     <picture>
-                        <source srcset="screenshots/03-Spending-Intelligence-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/03-Spending-Intelligence_framed.png" alt="AI Spending Intelligence screen" loading="lazy">
+                        <source srcset="screenshots/02-Targets-Light_framed.png" media="(prefers-color-scheme: light)">
+                        <img src="screenshots/02-Targets_framed.png" alt="Category targets" loading="lazy">
                     </picture>
                 </div>
             </div>
 
-            <!-- Row 3: Anomaly Detection — exclamationmark.triangle -->
+            <!-- Row 3: Move money -->
             <div class="feature-row reveal">
                 <div class="feature-text">
                     <div class="feature-icon circle-icon" style="background: #FF8C42;">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><circle cx="12" cy="17" r="0.5" fill="white"/></svg>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" y1="8" x2="22" y2="8"/><polyline points="6 4 2 8 6 12"/><line x1="22" y1="16" x2="2" y2="16"/><polyline points="18 12 22 16 18 20"/></svg>
                     </div>
-                    <h3>Anomaly Detection</h3>
-                    <p>On-device intelligence catches unusual transactions, duplicate charges, and merchant price shifts — so you never miss a suspicious charge.</p>
+                    <h3>Plans change. So can your budget.</h3>
+                    <p>Overspent on groceries? Cover it from another category in a tap. Move money between categories any time, and organize them in groups like Bills, Needs, Wants and Savings, or your own.</p>
                 </div>
                 <div class="feature-screenshot">
                     <picture>
-                        <source srcset="screenshots/08-Anomaly-Detection-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/08-Anomaly-Detection_framed.png" alt="Anomaly Detection screen" loading="lazy">
+                        <source srcset="screenshots/03-Move-Money-Light_framed.png" media="(prefers-color-scheme: light)">
+                        <img src="screenshots/03-Move-Money_framed.png" alt="Moving money between categories" loading="lazy">
                     </picture>
                 </div>
             </div>
 
-            <!-- Row 4: Smart Budgets — heart.text.clipboard -->
+            <!-- Row 4: Savings goals -->
             <div class="feature-row reverse reveal">
                 <div class="feature-text">
                     <div class="feature-icon circle-icon" style="background: #10B981;">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="18" rx="2"/><path d="M9 2v3h6V2"/><path d="M12 11l-1.5 1.5L12 14l3-3-1.5-1.5L12 11z" fill="white" stroke="none"/><path d="M8.5 18h7"/></svg>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2V5z"/><path d="M2 9v1c0 1.1.9 2 2 2h1"/></svg>
                     </div>
-                    <h3>Smart Budgets</h3>
-                    <p>Create custom budgets by category with real-time tracking, visual progress bars, and alerts before you overspend.</p>
+                    <h3>Save up for what matters</h3>
+                    <p>A goal is just a category with a target. Watch it fill up month by month, and when you buy the thing, spend from it without breaking the rest of your budget.</p>
                 </div>
                 <div class="feature-screenshot">
                     <picture>
-                        <source srcset="screenshots/04-Budgets-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/04-Budgets_framed.png" alt="Smart Budgets screen" loading="lazy">
+                        <source srcset="screenshots/04-Goals-Light_framed.png" media="(prefers-color-scheme: light)">
+                        <img src="screenshots/04-Goals_framed.png" alt="Savings goal" loading="lazy">
                     </picture>
                 </div>
             </div>
 
-            <!-- Row 5: Spending Heatmap — calendar -->
+            <!-- Row 5: Credit cards -->
             <div class="feature-row reveal">
                 <div class="feature-text">
                     <div class="feature-icon circle-icon" style="background: #FF6B6B;">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/><rect x="6" y="13" width="3" height="2.5" rx="0.5" fill="white" stroke="none"/><rect x="10.5" y="13" width="3" height="2.5" rx="0.5" fill="white" stroke="none" opacity="0.6"/><rect x="15" y="13" width="3" height="2.5" rx="0.5" fill="white" stroke="none" opacity="0.3"/></svg>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
                     </div>
-                    <h3>Spending Heatmap</h3>
-                    <p>See your spending patterns on a calendar heatmap. Instantly spot high-spend days and discover which days drain your wallet the most.</p>
+                    <h3>Credit cards, handled</h3>
+                    <p>Pay your card in a tap, check a statement against what you logged, get a reminder before it's due, and set up auto-pay for the due day.</p>
                 </div>
                 <div class="feature-screenshot">
                     <picture>
-                        <source srcset="screenshots/06-Heatmap-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/06-Heatmap_framed.png" alt="Spending Heatmap screen" loading="lazy">
+                        <source srcset="screenshots/05-Credit-Cards-Light_framed.png" media="(prefers-color-scheme: light)">
+                        <img src="screenshots/05-Credit-Cards_framed.png" alt="Credit card account" loading="lazy">
                     </picture>
                 </div>
             </div>
 
-            <!-- Row 6: Cash Flow Forecast -->
+            <!-- Row 6: Money Flow -->
             <div class="feature-row reverse reveal">
                 <div class="feature-text">
-                    <div class="feature-icon circle-icon" style="background: #38B6FF;">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                    <div class="feature-icon circle-icon" style="background: #4ECDC4;">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6c6 0 6 6 12 6h6"/><path d="M3 18c6 0 6-6 12-6"/><polyline points="18 9 21 12 18 15"/></svg>
                     </div>
-                    <h3>Cash Flow Forecast</h3>
-                    <p>Know your safe-to-spend amount and see projected balances 30, 60, and 90 days ahead — including upcoming bills and recurring transactions.</p>
+                    <h3>See where it all went</h3>
+                    <p>Money Flow follows every dollar from income to categories, including what you invested and what's left over. Spot trends, high-spend days and recurring subscriptions in Insights.</p>
                 </div>
                 <div class="feature-screenshot">
                     <picture>
-                        <source srcset="screenshots/05-Cash-Flow-Forecast-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/05-Cash-Flow-Forecast_framed.png" alt="Cash Flow Forecast screen" loading="lazy">
+                        <source srcset="screenshots/06-Money-Flow-Light_framed.png" media="(prefers-color-scheme: light)">
+                        <img src="screenshots/06-Money-Flow_framed.png" alt="Money Flow diagram" loading="lazy">
                     </picture>
                 </div>
             </div>
 
             <!-- Remaining features without screenshots -->
             <div class="feature-grid-header reveal">
-                <h3>Built-in tools</h3>
+                <h3>Logging takes seconds</h3>
             </div>
             <div class="feature-grid reveal">
                 <div class="feature-card glass-card">
-                    <div class="feature-icon circle-icon" style="background: #F59E0B;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 12 5.5 12 8 5 11 19 14 9 16.5 12 22 12"/></svg>
+                    <div class="feature-icon circle-icon" style="background: #A855F7;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
                     </div>
-                    <h3>Financial Health Score</h3>
-                    <p>Get graded A–F across categories with a wellness score out of 100.</p>
+                    <h3>Voice entry</h3>
+                    <p>Say what you spent, like "twelve dollars coffee", and Zeroed fills in the transaction.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon circle-icon" style="background: #F59E0B;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    </div>
+                    <h3>Shortcuts &amp; Apple Wallet</h3>
+                    <p>Log a purchase automatically when you pay with Apple Wallet, using a Shortcuts automation.</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon circle-icon" style="background: #E056A0;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6"/><path d="M2.5 22v-6h6"/><path d="M21.1 8A10 10 0 0 0 4.5 4.5L2.5 8"/><path d="M2.9 16a10 10 0 0 0 16.6 3.5l2-3.5"/></svg>
-                    </div>
-                    <h3>Subscription Tracker</h3>
-                    <p>Automatically detects recurring subscriptions and shows monthly costs at a glance.</p>
-                </div>
-                <div class="feature-card glass-card">
-                    <div class="feature-icon circle-icon" style="background: #A855F7;">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
                     </div>
-                    <h3>AI Statement Reader</h3>
-                    <p>Import bank statements from PDF, CSV, or OFX. On-device AI extracts transactions automatically.</p>
+                    <h3>Statement import</h3>
+                    <p>Bring in transactions from a PDF, CSV or OFX statement, with Undo.</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon circle-icon" style="background: #0EA5E9;">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
                     </div>
-                    <h3>iCloud Sync & Sharing</h3>
-                    <p>Syncs across all your devices via iCloud. Share with family through CloudKit.</p>
+                    <h3>iCloud sync &amp; sharing</h3>
+                    <p>Your budget on every device, and shared with your partner if you like.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon circle-icon" style="background: #38B6FF;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                    </div>
+                    <h3>Accounts &amp; net worth</h3>
+                    <p>Checking, savings, cards, loans and investments, with a cash flow forecast.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon circle-icon" style="background: #5856D6;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                    </div>
+                    <h3>Widgets &amp; reminders</h3>
+                    <p>Your budget on the Home Screen, and a nudge on days you haven't logged.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- ========================
-         Pricing — Free vs Pro
+         Pricing — Monthly vs Annual
          ======================== -->
     <section class="pricing" id="pricing">
         <div class="container">
             <div class="pricing-header reveal">
                 <h2>Simple, transparent pricing</h2>
-                <p class="pricing-intro">Start free. Upgrade when you're ready.</p>
+                <p class="pricing-intro">Every feature on both plans. Try it free for 2 months.</p>
             </div>
             <div class="pricing-grid reveal">
-                <!-- Free Plan -->
+                <!-- Monthly Plan -->
                 <div class="pricing-card glass-card">
-                    <div class="plan-badge free-badge">Free</div>
-                    <div class="plan-price">$0</div>
-                    <div class="plan-period">forever</div>
+                    <div class="plan-badge free-badge">Monthly</div>
+                    <div class="plan-price">$6.99<span class="plan-price-unit">/mo</span></div>
+                    <div class="plan-period">2-month free trial</div>
+                    <div class="plan-alt">billed monthly after the trial</div>
                     <ul class="plan-features">
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Up to 3 accounts</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Up to 2 budgets</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Up to 2 savings goals</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Up to 5 tags</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> 16 default categories</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> iCloud sync</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Basic insights</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Every feature included</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Unlimited accounts &amp; categories</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> iCloud sync &amp; sharing</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Cancel anytime</li>
                     </ul>
-                    <p class="plan-upgrade-hint">Need more power? Upgrade anytime.</p>
-                    <a href="https://apps.apple.com/app/tracksmart/id6761645067" class="plan-cta plan-cta-free">Get Started</a>
+                    <a href="https://apps.apple.com/app/zeroed/id6761645067" class="plan-cta plan-cta-free">Start Free Trial</a>
                 </div>
-                <!-- Pro Plan -->
+                <!-- Annual Plan -->
                 <div class="pricing-card glass-card-strong pricing-card-featured">
-                    <div class="plan-popular">Most Popular</div>
+                    <div class="plan-popular">Best Value</div>
                     <div class="plan-badge pro-badge">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5z"/></svg>
-                        PRO
+                        Annual
                     </div>
                     <div class="plan-price">$3.75<span class="plan-price-unit">/mo</span></div>
-                    <div class="plan-period">$44.99/year &middot; 7-day free trial</div>
-                    <div class="plan-alt">or $6.99/month</div>
-                    <div class="plan-includes">Everything in Free, plus:</div>
+                    <div class="plan-period">$44.99/year &middot; 2-month free trial</div>
+                    <div class="plan-alt">save about 46% vs monthly</div>
                     <ul class="plan-features">
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> <strong>Unlimited</strong> accounts, budgets &amp; goals</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> <strong>Unlimited</strong> tags &amp; custom categories</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> AI Spending Intelligence</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Cash Flow Forecast</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Financial Health Score</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Anomaly &amp; duplicate detection</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Spending Heatmap</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Money Flow visualization</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Subscription detection</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> PDF statement import</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> PDF report generation</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Advanced notifications</li>
-                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Backup &amp; restore</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Every feature included</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Unlimited accounts &amp; categories</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> iCloud sync &amp; sharing</li>
+                        <li class="included"><svg width="16" height="16"><use href="#icon-check"/></svg> Cancel anytime</li>
                     </ul>
-                    <a href="https://apps.apple.com/app/tracksmart/id6761645067" class="plan-cta plan-cta-pro">Start Free Trial</a>
+                    <a href="https://apps.apple.com/app/zeroed/id6761645067" class="plan-cta plan-cta-pro">Start Free Trial</a>
                 </div>
             </div>
+            <p class="pricing-intro reveal" style="font-size: 0.8rem; margin-top: 24px;">Free trial for new subscribers. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. Prices in USD; local prices may vary. See the <a href="terms.html">Terms of Service</a>.</p>
         </div>
     </section>
 
@@ -313,7 +316,7 @@
                         </div>
                         <h2>Your data is yours. Period.</h2>
                     </div>
-                    <p class="intro">Your financial data never leaves your device unless you choose to sync it yourself via iCloud. No accounts, no servers, no tracking.</p>
+                    <p class="intro">Your financial data stays on your device and, if you turn on sync, in your own iCloud. No bank login, no sign-up, no ads.</p>
                     <div class="commitment-list">
                         <div class="commitment-row">
                             <div class="commitment-row-icon circle-icon" style="background: #007AFF;">
@@ -326,20 +329,20 @@
                         </div>
                         <div class="commitment-row">
                             <div class="commitment-row-icon circle-icon" style="background: #AF52DE;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
                             </div>
                             <div>
-                                <h4>Zero Tracking</h4>
-                                <p>No analytics, no behavior tracking, no third-party data sharing.</p>
+                                <h4>Anonymous Usage Stats Only</h4>
+                                <p>Anonymous feature counts help us improve the app. Never your amounts, payees or accounts. <a href="privacy.html">Details</a></p>
                             </div>
                         </div>
                         <div class="commitment-row">
                             <div class="commitment-row-icon circle-icon" style="background: #5856D6;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
                             </div>
                             <div>
-                                <h4>No Third-Party SDKs</h4>
-                                <p>Built entirely with Apple frameworks. No external code in the app.</p>
+                                <h4>No Ads or Data Sales</h4>
+                                <p>No ad networks. We never sell or share your data.</p>
                             </div>
                         </div>
                         <div class="commitment-row">
@@ -347,16 +350,16 @@
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="8" y="10" width="8" height="6" rx="1"/><path d="M10 10V8a2 2 0 1 1 4 0v2"/></svg>
                             </div>
                             <div>
-                                <h4>Encrypted & Offline</h4>
-                                <p>iOS Data Protection encrypts at rest. No account or sign-up required.</p>
+                                <h4>Encrypted &amp; No Sign-Up</h4>
+                                <p>iOS Data Protection encrypts at rest. No account needed.</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="commitment-screenshot">
                     <picture>
-                        <source srcset="screenshots/09-Privacy-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/09-Privacy_framed.png" alt="Privacy settings screen" loading="lazy">
+                        <source srcset="screenshots/07-Privacy-Light_framed.png" media="(prefers-color-scheme: light)">
+                        <img src="screenshots/07-Privacy_framed.png" alt="Privacy &amp; Security screen" loading="lazy">
                     </picture>
                 </div>
             </div>
@@ -409,10 +412,10 @@
     <!-- Closing CTA -->
     <section class="cta-closing reveal">
         <div class="container">
-            <h2>Ready to take control?</h2>
-            <p>Start tracking smarter today — no account required.</p>
+            <h2>Ready to give every dollar a job?</h2>
+            <p>Try Zeroed free for 2 months. No account required.</p>
             <div class="badge-row">
-                <a href="https://apps.apple.com/app/tracksmart/id6761645067" class="app-store-badge">
+                <a href="https://apps.apple.com/app/zeroed/id6761645067" class="app-store-badge">
                     <picture>
                         <source srcset="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" media="(prefers-color-scheme: light)">
                         <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store">
