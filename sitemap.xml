@@ -21,15 +21,15 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://automation-and-dev.com/tracksmart/</loc>
+    <loc>https://automation-and-dev.com/zeroed/</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://automation-and-dev.com/tracksmart/privacy.html</loc>
+    <loc>https://automation-and-dev.com/zeroed/privacy.html</loc>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://automation-and-dev.com/tracksmart/terms.html</loc>
+    <loc>https://automation-and-dev.com/zeroed/terms.html</loc>
     <priority>0.3</priority>
   </url>
 </urlset>
