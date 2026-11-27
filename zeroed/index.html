@@ -10,7 +10,6 @@
     <!-- Open Graph -->
     <meta property="og:title" content="Zeroed — Zero-Based Budget">
     <meta property="og:description" content="Give every dollar a job. Assign the money you have, see what's left in every category, and stay on plan. Try it free for 2 months.">
-    <!-- Switch to a 2.0 screenshot (e.g. screenshots/01-Budget-Light_framed.png) once it's added. -->
     <meta property="og:image" content="https://automation-and-dev.com/zeroed/icon-light.png">
     <meta property="og:url" content="https://automation-and-dev.com/zeroed/">
     <meta property="og:type" content="website">
@@ -77,10 +76,7 @@
             </div>
             <div class="hero-phone">
                 <div class="hero-phone-glow"></div>
-                <picture>
-                    <source srcset="screenshots/01-Budget-Light_framed.png" media="(prefers-color-scheme: light)">
-                    <img src="screenshots/01-Budget-Light_framed.png" alt="Zeroed budget with Ready to Assign and categories" width="260" height="532">
-                </picture>
+                <img src="screenshots/01-Budget.png" alt="Zeroed budget with Ready to Assign and categories" width="260" height="532">
             </div>
         </div>
     </section>
@@ -98,11 +94,6 @@
     <section class="features" id="features">
         <div class="container">
             <h2>A budget that keeps up with you</h2>
-            <!-- Light screenshots only for now: when the dark ones are added, point each img src back at the dark file and remove the inline display: none. -->
-            <div class="screenshot-toggle-bar" style="display: none">
-                <span class="toggle-hint">Preview in</span>
-                <button id="screenshot-toggle" class="theme-toggle" aria-label="Toggle screenshot theme"></button>
-            </div>
 
             <!-- Row 1: Every dollar gets a job -->
             <div class="feature-row reveal">
@@ -114,10 +105,7 @@
                     <p>Ready to Assign shows the money you have that isn't planned yet. Assign it to categories until it reaches zero, and always know what's left to spend in each one.</p>
                 </div>
                 <div class="feature-screenshot">
-                    <picture>
-                        <source srcset="screenshots/01-Budget-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/01-Budget-Light_framed.png" alt="Budget screen with Ready to Assign" loading="lazy">
-                    </picture>
+                    <img src="screenshots/01-Budget.png" alt="Budget screen with Ready to Assign" loading="lazy">
                 </div>
             </div>
 
@@ -131,10 +119,7 @@
                     <p>Set a weekly or monthly amount, or save toward a total by a date. Assign to Targets funds every category in one tap, and Monthly Targets shows how your plan compares with the income you expect.</p>
                 </div>
                 <div class="feature-screenshot">
-                    <picture>
-                        <source srcset="screenshots/02-Targets-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/02-Targets-Light_framed.png" alt="Category targets" loading="lazy">
-                    </picture>
+                    <img src="screenshots/02-Targets.png" alt="Category targets" loading="lazy">
                 </div>
             </div>
 
@@ -148,10 +133,7 @@
                     <p>Overspent on groceries? Cover it from another category in a tap. Move money between categories any time, and organize them in groups like Bills, Needs, Wants and Savings, or your own.</p>
                 </div>
                 <div class="feature-screenshot">
-                    <picture>
-                        <source srcset="screenshots/03-Move-Money-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/03-Move-Money-Light_framed.png" alt="Moving money between categories" loading="lazy">
-                    </picture>
+                    <img src="screenshots/03-Move-Money.png" alt="Moving money between categories" loading="lazy">
                 </div>
             </div>
 
@@ -165,10 +147,7 @@
                     <p>A goal is just a category with a target. Watch it fill up month by month, and when you buy the thing, spend from it without breaking the rest of your budget.</p>
                 </div>
                 <div class="feature-screenshot">
-                    <picture>
-                        <source srcset="screenshots/04-Goals-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/04-Goals-Light_framed.png" alt="Savings goal" loading="lazy">
-                    </picture>
+                    <img src="screenshots/04-Goals.png" alt="Savings goal" loading="lazy">
                 </div>
             </div>
 
@@ -182,10 +161,7 @@
                     <p>Pay your card in a tap, check a statement against what you logged, get a reminder before it's due, and set up auto-pay for the due day.</p>
                 </div>
                 <div class="feature-screenshot">
-                    <picture>
-                        <source srcset="screenshots/05-Credit-Cards-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/05-Credit-Cards-Light_framed.png" alt="Credit card account" loading="lazy">
-                    </picture>
+                    <img src="screenshots/05-Credit-Cards.png" alt="Credit card account" loading="lazy">
                 </div>
             </div>
 
@@ -199,10 +175,21 @@
                     <p>Money Flow follows every dollar from income to categories, including what you invested and what's left over. Spot trends, high-spend days and recurring subscriptions in Insights.</p>
                 </div>
                 <div class="feature-screenshot">
-                    <picture>
-                        <source srcset="screenshots/06-Money-Flow-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/06-Money-Flow-Light_framed.png" alt="Money Flow diagram" loading="lazy">
-                    </picture>
+                    <img src="screenshots/06-Money-Flow.png" alt="Money Flow diagram" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Row 7: Net worth -->
+            <div class="feature-row reveal">
+                <div class="feature-text">
+                    <div class="feature-icon circle-icon" style="background: #38B6FF;">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                    </div>
+                    <h3>Track and grow your net worth</h3>
+                    <p>Checking, savings, cards, loans and investments in one place. The net worth trend shows how far you've come, and the cash flow forecast shows what's ahead.</p>
+                </div>
+                <div class="feature-screenshot">
+                    <img src="screenshots/07-Net-Worth.png" alt="Accounts screen with net worth trend" loading="lazy">
                 </div>
             </div>
 
@@ -240,11 +227,11 @@
                     <p>Your budget on every device, and shared with your partner if you like.</p>
                 </div>
                 <div class="feature-card glass-card">
-                    <div class="feature-icon circle-icon" style="background: #38B6FF;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                    <div class="feature-icon circle-icon" style="background: #10B981;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
                     </div>
-                    <h3>Accounts &amp; net worth</h3>
-                    <p>Checking, savings, cards, loans and investments, with a cash flow forecast.</p>
+                    <h3>Smart rules</h3>
+                    <p>Set a rule once, and matching transactions get their category, account and tags for you.</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon circle-icon" style="background: #5856D6;">
@@ -305,63 +292,55 @@
     </section>
 
     <!-- ========================
-         Privacy Commitment + Screenshot
+         Privacy Commitment
          ======================== -->
     <section class="commitment">
         <div class="container">
-            <div class="commitment-layout reveal">
-                <div class="commitment-card glass-card-strong">
-                    <div class="commitment-header">
-                        <div class="commitment-shield circle-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M12 2L3 7v5c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/></svg>
-                        </div>
-                        <h2>Your data is yours. Period.</h2>
+            <div class="commitment-card glass-card-strong reveal">
+                <div class="commitment-header">
+                    <div class="commitment-shield circle-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M12 2L3 7v5c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/></svg>
                     </div>
-                    <p class="intro">Your financial data stays on your device and, if you turn on sync, in your own iCloud. No bank login, no sign-up, no ads.</p>
-                    <div class="commitment-list">
-                        <div class="commitment-row">
-                            <div class="commitment-row-icon circle-icon" style="background: #007AFF;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-                            </div>
-                            <div>
-                                <h4>On-Device Storage</h4>
-                                <p>All data stored locally. iCloud sync is optional and private.</p>
-                            </div>
-                        </div>
-                        <div class="commitment-row">
-                            <div class="commitment-row-icon circle-icon" style="background: #AF52DE;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-                            </div>
-                            <div>
-                                <h4>Anonymous Usage Stats Only</h4>
-                                <p>Anonymous feature counts help us improve the app. Never your amounts, payees or accounts. <a href="privacy.html">Details</a></p>
-                            </div>
-                        </div>
-                        <div class="commitment-row">
-                            <div class="commitment-row-icon circle-icon" style="background: #5856D6;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
-                            </div>
-                            <div>
-                                <h4>No Ads or Data Sales</h4>
-                                <p>No ad networks. We never sell or share your data.</p>
-                            </div>
-                        </div>
-                        <div class="commitment-row">
-                            <div class="commitment-row-icon circle-icon" style="background: #34C759;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="8" y="10" width="8" height="6" rx="1"/><path d="M10 10V8a2 2 0 1 1 4 0v2"/></svg>
-                            </div>
-                            <div>
-                                <h4>Encrypted &amp; No Sign-Up</h4>
-                                <p>iOS Data Protection encrypts at rest. No account needed.</p>
-                            </div>
-                        </div>
-                    </div>
+                    <h2>Your data is yours. Period.</h2>
                 </div>
-                <div class="commitment-screenshot">
-                    <picture>
-                        <source srcset="screenshots/07-Privacy-Light_framed.png" media="(prefers-color-scheme: light)">
-                        <img src="screenshots/07-Privacy-Light_framed.png" alt="Privacy &amp; Security screen" loading="lazy">
-                    </picture>
+                <p class="intro">Your financial data stays on your device and, if you turn on sync, in your own iCloud. No bank login, no sign-up, no ads.</p>
+                <div class="commitment-list">
+                    <div class="commitment-row">
+                        <div class="commitment-row-icon circle-icon" style="background: #007AFF;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        </div>
+                        <div>
+                            <h4>On-Device Storage</h4>
+                            <p>All data stored locally. iCloud sync is optional and private.</p>
+                        </div>
+                    </div>
+                    <div class="commitment-row">
+                        <div class="commitment-row-icon circle-icon" style="background: #AF52DE;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        </div>
+                        <div>
+                            <h4>Anonymous Usage Stats Only</h4>
+                            <p>Anonymous feature counts help us improve the app. Never your amounts, payees or accounts. <a href="privacy.html">Details</a></p>
+                        </div>
+                    </div>
+                    <div class="commitment-row">
+                        <div class="commitment-row-icon circle-icon" style="background: #5856D6;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+                        </div>
+                        <div>
+                            <h4>No Ads or Data Sales</h4>
+                            <p>No ad networks. We never sell or share your data.</p>
+                        </div>
+                    </div>
+                    <div class="commitment-row">
+                        <div class="commitment-row-icon circle-icon" style="background: #34C759;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="8" y="10" width="8" height="6" rx="1"/><path d="M10 10V8a2 2 0 1 1 4 0v2"/></svg>
+                        </div>
+                        <div>
+                            <h4>Encrypted &amp; No Sign-Up</h4>
+                            <p>iOS Data Protection encrypts at rest. No account needed.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -459,41 +438,6 @@
                 target.scrollIntoView();
                 document.body.style.opacity = '1';
             });
-        })();
-    </script>
-
-    <!-- Screenshot theme toggle — cycles Auto → Light → Dark -->
-    <script>
-        (function() {
-            var KEY = 'screenshotTheme';
-            var btn = document.getElementById('screenshot-toggle');
-            var SELECTOR = '.hero-phone picture > source, .feature-screenshot picture > source, .commitment-screenshot picture > source';
-            var modes = ['auto', 'light', 'dark'];
-            var mediaMap = { auto: '(prefers-color-scheme: light)', light: 'all', dark: 'not all' };
-            var icons = {
-                auto: '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18V4a8 8 0 1 1 0 16z"/></svg>',
-                light: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>',
-                dark: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
-            };
-            var labels = { auto: 'Auto', light: 'Light', dark: 'Dark' };
-            var current = localStorage.getItem(KEY);
-            if (!modes.includes(current)) current = 'auto';
-
-            function apply(mode) {
-                document.querySelectorAll(SELECTOR).forEach(function(s) {
-                    s.setAttribute('media', mediaMap[mode]);
-                });
-                btn.innerHTML = icons[mode] + ' ' + labels[mode];
-                btn.setAttribute('aria-label', 'Screenshots: ' + labels[mode]);
-                localStorage.setItem(KEY, mode);
-                current = mode;
-            }
-
-            btn.addEventListener('click', function() {
-                apply(modes[(modes.indexOf(current) + 1) % modes.length]);
-            });
-
-            apply(current);
         })();
     </script>
 </body>
